@@ -1,0 +1,273 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+/* Sidebar */
+.sidebar {
+    width: 260px;
+    height: 100vh;
+    background-color: #2f3542;
+    position: sticky;
+    top: 0;
+    left: 0;
+    padding-top: 20px;
+}
+
+/* Header */
+.top-header {
+    margin-bottom: 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.header-right {
+    display: flex;
+    align-items: center;
+}
+
+.divider {
+    width: 1px;
+    height: 30px;
+    background-color: #dfe0eb;
+    margin: 0 20px;
+}
+
+/* Icons */
+.header-icon {
+    font-size: 18px;
+    color: #9fa2b4;
+    margin-right: 15px;
+    cursor: pointer;
+}
+
+
+.header-icon:hover {
+    color: #3751ff;
+}
+
+.sidebar-header {
+    padding: 20px;
+}
+
+.nav-link {
+    color: #a4b0be;
+    padding: 14px 25px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+/* Logo */
+.logo-circle {
+    width: 35px;
+    height: 35px;
+    background-color: #3751ff;
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-right: 10px;
+}
+
+/* Logo text */
+.logo-text {
+    color: #969696;
+    font-weight: bold;
+}
+
+/* Hover */
+.nav-link:hover {
+    background-color: #3a3f4b;
+    color: white;
+}
+
+/* Active */
+.nav-link.active {
+    background-color: #3a3f4b;
+    color: white;
+    border-left: 3px solid #3751ff;
+}
+
+/* Divider */
+hr {
+    border-color: rgba(255,255,255,0.1);
+}
+
+/* Main content */
+.main-content {
+    background: #f7f8fc;
+    padding: 30px;
+    width: 100%;
+}
+
+/* Header sections */
+.top-header {
+    margin-bottom: 30px;
+}
+
+/* Profile pic (say cheese or not) */
+.avatar {
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    object-fit: cover; 
+    border: 2px solid #dfe0eb;
+}
+.user-profile p {
+    margin-right: 10px;
+}
+.page-title {
+    font-weight: 600;
+}
+.header-right i {
+    margin-right: 20px;
+    cursor: pointer;
+}
+/* header section ends */
+
+/* Card stats */
+
+.stat-card {
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    text-align: center;
+    border: 1px solid #eee;
+    cursor: pointer;
+    transition: .3s;
+}
+
+.stat-card:hover {
+    transform: translateY(-3px);
+    border: 2px solid #3751ff;
+    color: #3751ff;
+}
+
+.stat-card span {
+    color: #9fa2b4;
+}
+
+.stat-card h2 {
+    margin-top: 10px;
+}
+
+/* card stats ends */
+
+/* chart section */
+.trends-card {
+    height: 100%;
+}
+
+.trends-img {
+    width: 100%;
+    height: 350px; 
+    object-fit: cover; 
+    border-radius: 10px;
+}
+.row.mt-4 {
+    align-items: stretch;
+}
+
+/* chart section ends */
+
+/* Dashboard Card */
+.dashboard-card {
+    border-radius: 12px;
+    border: 1px solid #e6e8ec;
+}
+
+.custom-header {
+    background: white;
+    border-bottom: none;
+}
+
+.custom-header h5 {
+    margin: 0;
+    font-weight: 600;
+}
+
+.custom-header small {
+    color: #9fa2b4;
+}
+
+.view-link {
+    color: #3751ff;
+    font-size: 14px;
+    text-decoration: none;
+}
+
+.list-group-item {
+    border: none;
+    border-top: 1px solid #eee;
+    padding: 18px 20px;
+    font-size: 14px;
+}
+.ticket-number {
+    color: #9fa2b4;
+}
+
+/* dashboard card ends */
+
+/* Tasks */
+
+.task {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 20px;
+    border-top: 1px solid #eee;
+    font-size: 14px;
+}
+
+.task input {
+    margin-right: 10px;
+}
+
+.create-task {
+    color: #9fa2b4;
+}
+
+/* Badges for tasks*/
+
+.badge {
+    padding: 5px 12px;
+    border-radius: 12px;
+    font-size: 11px;
+}
+
+.urgent {
+    background: #feca57;
+    color: white;
+}
+
+.new {
+    background: #1dd1a1;
+    color: white;
+}
+
+.default {
+    background: #e6e8ec;
+    color: #9fa2b4;
+}
+
+/* tasks ends */
+
+/* mobile responsive */
+@media (max-width: 768px) {
+    .sidebar {
+        display: none;
+    }
+
+    .top-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 15px;
+    }
+
+    .header-right {
+        width: 100%;
+        justify-content: space-between;
+    }
+}
